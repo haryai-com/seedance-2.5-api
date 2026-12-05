@@ -4,6 +4,8 @@
 
 在 [HaryAI](https://haryai.com/zh/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 用 Seedance 2.5 和 Seedance 2.5 Flash，价格是 BytePlus 官方价 88 折。接口和火山方舟（Volcengine Ark）一样，也支持 OpenAI Videos 格式。不用开 BytePlus 或火山引擎账号，一个 HaryAI 的 key 就够了。
 
+Seedance 2.0、2.0 Fast 和 2.0 mini 在 HaryAI 上也能用，官方价 33 折起：[Seedance 2.0](https://haryai.com/zh/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api)。
+
 这个仓库讲怎么调用：curl 示例、一个不依赖任何包的 Node 脚本，还有常见问题的回答。完整接口文档见 [docs/video.md](https://haryai.com/docs/video.md)。
 
 ## 模型
@@ -12,8 +14,6 @@
 |---|---|---|---|
 | Seedance 2.5 | `doubao-seedance-2-5-260628` | 480p、720p、1080p | 4 到 30 秒 |
 | Seedance 2.5 Flash | `doubao-seedance-2-5-flash-261115` | 480p、720p | 4 到 30 秒 |
-| Seedance 2.5 Unlock | `dreamina-seedance-2-5-260628` | 480p、720p、1080p | 4 到 30 秒 |
-| Seedance 2.5 Flash Unlock | `dreamina-seedance-2-5-flash-261115` | 480p、720p | 4 到 30 秒 |
 
 请一定写明 `duration`（或 `seconds`）。声音可以一起生成，有没有声音都是同一个价。
 
@@ -33,7 +33,7 @@
 
 ### 解禁版 官方价 94 折
 
-同一个版本，内容限制更少，用它自己的模型名，比如 `dreamina-seedance-2-5-260628`。仍然有内容审核，被拒的任务全额退回。
+Unlock 是解禁版：同一个版本，内容限制更少，用它自己的模型名，比如 `dreamina-seedance-2-5-260628`。仍然有内容审核，被拒的任务全额退回。
 
 | 模型 | 分辨率 | 官方价 | HaryAI | HaryAI 一段 5 秒 |
 |---|---|---|---|---|

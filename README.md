@@ -4,6 +4,8 @@
 
 Use Seedance 2.5 and Seedance 2.5 Flash through [HaryAI](https://haryai.com/en/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) at 12% off BytePlus's official price, with a Volcengine Ark compatible API (and an OpenAI Videos compatible one). You don't need a BytePlus or Volcengine account: one HaryAI key is enough.
 
+Seedance 2.0, 2.0 Fast and 2.0 mini are on HaryAI too, up to 67% off: [Seedance 2.0](https://haryai.com/en/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
+
 This repo shows how to call it: curl, a zero-dependency Node script, and answers to common questions. The full reference is [docs/video.md](https://haryai.com/docs/video.md).
 
 ## Models
@@ -12,8 +14,6 @@ This repo shows how to call it: curl, a zero-dependency Node script, and answers
 |---|---|---|---|
 | Seedance 2.5 | `doubao-seedance-2-5-260628` | 480p, 720p, 1080p | 4 to 30 s |
 | Seedance 2.5 Flash | `doubao-seedance-2-5-flash-261115` | 480p, 720p | 4 to 30 s |
-| Seedance 2.5 Unlock | `dreamina-seedance-2-5-260628` | 480p, 720p, 1080p | 4 to 30 s |
-| Seedance 2.5 Flash Unlock | `dreamina-seedance-2-5-flash-261115` | 480p, 720p | 4 to 30 s |
 
 Always set `duration` (or `seconds`). Sound is generated on request, at the same price with or without it.
 
@@ -31,9 +31,9 @@ US dollars per second of 16:9 output, no reference video. 12% off the official B
 
 With a reference video the per-second price is lower, and the reference video's length is billed too. Current prices: [Seedance API pricing](https://haryai.com/en/seedance-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
 
-### Unlocked version, 6% off the official price
+### Unlock models, 6% off the official price
 
-The same versions with fewer content limits, each under its own model name, as in `dreamina-seedance-2-5-260628`. Content review still applies, and a refused task is refunded in full.
+An Unlock is the same version with fewer content limits, under its own model name, as in `dreamina-seedance-2-5-260628`. Content review still applies, and a refused task is refunded in full.
 
 | Model | Resolution | Official | HaryAI | 5 s clip on HaryAI |
 |---|---|---|---|---|
