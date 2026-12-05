@@ -135,10 +135,6 @@ No. Your HaryAI key is enough. You don't open an account, verify a company or ap
 
 Yes. Every request goes to the official model. Each task's reply shows the tokens it used.
 
-### Does a Coding Plan cover video?
-
-No. Video is paid from the balance only. The HaryAI Coding Plan is for DeepSeek.
-
 ### Is there a discount for large purchases?
 
 Yes. Write to support@haryai.com for a direct top-up at a bigger discount.

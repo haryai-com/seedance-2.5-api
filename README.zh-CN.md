@@ -135,10 +135,6 @@ Seedance 2.5 每秒 480p $0.09，720p $0.203，1080p $0.50（官方价 480p $0.1
 
 是。调用的就是官方模型，每个任务的返回里都能看到用了多少 token。
 
-### Coding Plan 能用来生成视频吗？
-
-不能。视频只从余额扣费，HaryAI 的 Coding Plan 只用于 DeepSeek。
-
 ### 大额充值有更多折扣吗？
 
 有。写信到 support@haryai.com，可以直充，折扣更多。
