@@ -215,6 +215,6 @@ key、模型和余额相关的错误：
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-04。
+价格截至 2026-12-06。
 
-<!-- 2026-12-04 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
+<!-- 2026-12-06 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->

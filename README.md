@@ -215,6 +215,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-04.
+Prices as of 2026-12-06.
 
-<!-- Generated on 2026-12-04 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-06 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
