@@ -155,7 +155,7 @@ Only in those that let you enter your own base URL and key. Many hosted canvases
 
 Send your agent the prompt from your account page once. Then just say “make a 5-second video with Seedance 2.5: …”. The prompt is on your [account page](https://haryai.com/en/dashboard?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api): it installs the HaryAI plugin or skills and stores your key.
 
-Claude Code runs on your own Claude plan as usual; only the video is paid from your HaryAI balance. Codex doesn't need to switch to DeepSeek first. Guides: [Seedance 2.5 in Claude Code](https://haryai.com/en/seedance-2-5-claude?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api), [Seedance 2.5 in Codex](https://haryai.com/en/seedance-2-5-codex?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
+Claude Code runs on your own Claude plan as usual; only the video is paid from your HaryAI balance. Codex doesn't need to switch to DeepSeek first. Guides: [Seedance 2.5 in Claude Code](https://haryai.com/en/seedance-claude-code?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api), [Seedance 2.5 in Codex](https://haryai.com/en/seedance-2-5-codex?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
 
 ### How are billing tokens calculated?
 
@@ -211,6 +211,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-06.
+Prices as of 2026-12-07.
 
-<!-- Generated on 2026-12-06 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-07 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
