@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Use Seedance 2.5 and Seedance 2.5 Flash through [HaryAI](https://haryai.com/en/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) at 12% off BytePlus's official price, with a Volcengine Ark compatible API (and an OpenAI Videos compatible one). You don't need a BytePlus or Volcengine account: one HaryAI key is enough.
+Use Seedance 2.5 and Seedance 2.5 Flash through [HaryAI](https://haryai.com/en/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) at 12% off BytePlus's official price, with a Volcengine Ark compatible API (and an OpenAI Videos compatible one). You don't need a BytePlus or Volcengine account. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices.
 
 Seedance 2.0, 2.0 Fast and 2.0 mini are on HaryAI too, up to 67% off: [Seedance 2.0](https://haryai.com/en/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
 
@@ -211,6 +211,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-07.
+Prices as of 2026-12-09.
 
-<!-- Generated on 2026-12-07 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-09 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->

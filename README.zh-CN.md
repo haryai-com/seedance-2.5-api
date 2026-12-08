@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-在 [HaryAI](https://haryai.com/zh/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 用 Seedance 2.5 和 Seedance 2.5 Flash，价格是 BytePlus 官方价 88 折。接口和火山方舟（Volcengine Ark）一样，也支持 OpenAI Videos 格式。不用开 BytePlus 或火山引擎账号，一个 HaryAI 的 key 就够了。
+在 [HaryAI](https://haryai.com/zh/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 用 Seedance 2.5 和 Seedance 2.5 Flash，价格是 BytePlus 官方价 88 折。接口和火山方舟（Volcengine Ark）一样，也支持 OpenAI Videos 格式。不用开 BytePlus 或火山引擎账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。
 
 Seedance 2.0、2.0 Fast 和 2.0 mini 在 HaryAI 上也能用，官方价 33 折起：[Seedance 2.0](https://haryai.com/zh/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api)。
 
@@ -211,6 +211,6 @@ key、模型和余额相关的错误：
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-07。
+价格截至 2026-12-09。
 
-<!-- 2026-12-07 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
+<!-- 2026-12-09 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
