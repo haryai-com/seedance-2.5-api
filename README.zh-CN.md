@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-在 [HaryAI](https://haryai.com/zh/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 用 Seedance 2.5 和 Seedance 2.5 Flash，价格是 BytePlus 官方价 88 折。接口和火山方舟（Volcengine Ark）一样，也支持 OpenAI Videos 格式。不用开 BytePlus 或火山引擎账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。
+在 [HaryAI](https://haryai.com/zh/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 用 Seedance 2.5 和 Seedance 2.5 Flash，价格是 BytePlus 官方价 88 折。接口和火山方舟（Volcengine Ark）一样。不用开 BytePlus 或火山引擎账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。
 
 Seedance 2.0、2.0 Fast 和 2.0 mini 在 HaryAI 上也能用，官方价 33 折起：[Seedance 2.0](https://haryai.com/zh/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api)。
 
@@ -87,25 +87,6 @@ curl "https://api.haryai.com/api/v3/contents/generations/tasks?page_size=20&filt
   -H "Authorization: Bearer $HARYAI_KEY"
 ```
 
-### OpenAI Videos 格式（接口地址 `https://api.haryai.com/v1`）
-
-```sh
-# 1. Submit (JSON or multipart)
-curl https://api.haryai.com/v1/videos \
-  -H "Authorization: Bearer $HARYAI_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"model":"doubao-seedance-2-5-260628","prompt":"A cat dancing in the rain","seconds":5,"size":"1280x720"}'
-
-# 2. Poll
-curl https://api.haryai.com/v1/videos/<id> -H "Authorization: Bearer $HARYAI_KEY"
-
-# 3. Download (needs the key)
-curl -L -o video.mp4 https://api.haryai.com/v1/videos/<id>/content \
-  -H "Authorization: Bearer $HARYAI_KEY"
-```
-
-`size` 写成 `宽x高`，按长边定档：长边 1920 及以上是 1080p，1280 及以上是 720p，更小的是 480p。`status` 有 `queued`、`in_progress`、`completed`、`failed` 四种。
-
 ### Node 18 脚本，零依赖
 
 [`examples/seedance.mjs`](examples/seedance.mjs) 会提交任务、每 10 秒查一次、把 MP4 存到 `./out`。key 从环境变量 `HARYAI_KEY` 读取。
@@ -121,7 +102,7 @@ node examples/seedance.mjs "雨夜的霓虹小巷，一把红伞" --duration 5 -
 
 ### Seedance 2.5 API 怎么调用？
 
-按火山方舟的格式向 `https://api.haryai.com/api/v3/contents/generations/tasks` 提交，请求头带 `Authorization: Bearer <HARYAI_KEY>`，模型填 `doubao-seedance-2-5-260628`（Flash 填 `doubao-seedance-2-5-flash-261115`）。然后轮询 `/contents/generations/tasks/<id>`，到 `succeeded` 后下载 `content.video_url`。只支持 OpenAI 格式的工具，接口地址填 `https://api.haryai.com/v1`，调用 `/v1/videos`。
+按火山方舟的格式向 `https://api.haryai.com/api/v3/contents/generations/tasks` 提交，请求头带 `Authorization: Bearer <HARYAI_KEY>`，模型填 `doubao-seedance-2-5-260628`（Flash 填 `doubao-seedance-2-5-flash-261115`）。然后轮询 `/contents/generations/tasks/<id>`，到 `succeeded` 后下载 `content.video_url`。
 
 ### Seedance 2.5 每秒多少钱？
 
@@ -171,7 +152,7 @@ Claude Code 照常用你自己的 Claude 订阅，只有视频从 HaryAI 余额�
 
 ### 成片链接能用多久？
 
-任务完成后 24 小时内有效，请在这之前保存。火山方舟格式的 `content.video_url` 下载不需要 key，OpenAI 格式的 `/v1/videos/<id>/content` 需要带 key。
+任务完成后 24 小时内有效，请在这之前保存。火山方舟格式的 `content.video_url` 下载不需要 key。
 
 ### 报错是什么意思？
 
@@ -211,6 +192,6 @@ key、模型和余额相关的错误：
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-09。
+价格截至 2026-12-11。
 
-<!-- 2026-12-09 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
+<!-- 2026-12-11 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->

@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Use Seedance 2.5 and Seedance 2.5 Flash through [HaryAI](https://haryai.com/en/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) at 12% off BytePlus's official price, with a Volcengine Ark compatible API (and an OpenAI Videos compatible one). You don't need a BytePlus or Volcengine account. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices.
+Use Seedance 2.5 and Seedance 2.5 Flash through [HaryAI](https://haryai.com/en/seedance-2-5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) at 12% off BytePlus's official price, with a Volcengine Ark compatible API. You don't need a BytePlus or Volcengine account. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices.
 
 Seedance 2.0, 2.0 Fast and 2.0 mini are on HaryAI too, up to 67% off: [Seedance 2.0](https://haryai.com/en/seedance-2-0?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
 
@@ -87,25 +87,6 @@ curl "https://api.haryai.com/api/v3/contents/generations/tasks?page_size=20&filt
   -H "Authorization: Bearer $HARYAI_KEY"
 ```
 
-### OpenAI Videos format (base URL `https://api.haryai.com/v1`)
-
-```sh
-# 1. Submit (JSON or multipart)
-curl https://api.haryai.com/v1/videos \
-  -H "Authorization: Bearer $HARYAI_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"model":"doubao-seedance-2-5-260628","prompt":"A cat dancing in the rain","seconds":5,"size":"1280x720"}'
-
-# 2. Poll
-curl https://api.haryai.com/v1/videos/<id> -H "Authorization: Bearer $HARYAI_KEY"
-
-# 3. Download (needs the key)
-curl -L -o video.mp4 https://api.haryai.com/v1/videos/<id>/content \
-  -H "Authorization: Bearer $HARYAI_KEY"
-```
-
-`size` is `WIDTHxHEIGHT`; the longer side picks the tier: 1920 or more is 1080p, 1280 or more is 720p, anything smaller is 480p. `status` is `queued`, `in_progress`, `completed` or `failed`.
-
 ### Node 18, no dependencies
 
 [`examples/seedance.mjs`](examples/seedance.mjs) submits a task, polls every 10 seconds and saves the MP4 to `./out`. It reads the key from `HARYAI_KEY`.
@@ -121,7 +102,7 @@ Options: `--model`, `--duration`, `--resolution`, `--ratio`, `--audio`, `--image
 
 ### How do I call the Seedance 2.5 API?
 
-Send an Ark request to `https://api.haryai.com/api/v3/contents/generations/tasks` with `Authorization: Bearer <HARYAI_KEY>` and model `doubao-seedance-2-5-260628` (or `doubao-seedance-2-5-flash-261115` for Flash). Poll `/contents/generations/tasks/<id>` until `succeeded`, then download `content.video_url`. Tools that only speak the OpenAI format use `https://api.haryai.com/v1` and `/v1/videos`.
+Send an Ark request to `https://api.haryai.com/api/v3/contents/generations/tasks` with `Authorization: Bearer <HARYAI_KEY>` and model `doubao-seedance-2-5-260628` (or `doubao-seedance-2-5-flash-261115` for Flash). Poll `/contents/generations/tasks/<id>` until `succeeded`, then download `content.video_url`.
 
 ### How much does Seedance 2.5 cost per second?
 
@@ -171,7 +152,7 @@ No. A failed or timed-out task is refunded in full. So is a task turned down by 
 
 ### How long is the video link valid?
 
-24 hours after the task finishes. The Ark `content.video_url` needs no key. The OpenAI format `/v1/videos/<id>/content` needs the key.
+24 hours after the task finishes. The Ark `content.video_url` needs no key.
 
 ### What do the errors mean?
 
@@ -211,6 +192,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-09.
+Prices as of 2026-12-11.
 
-<!-- Generated on 2026-12-09 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-11 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
