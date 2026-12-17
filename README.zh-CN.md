@@ -45,7 +45,7 @@ Unlock 是解禁版：同一个版本，内容限制更少，用它自己的模�
 
 ## 快速开始
 
-1. 在 [haryai.com](https://haryai.com/zh/signup?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 注册。新账号验证邮箱后送 $0.35 余额，够用 Seedance 2.5 生成一段 5 秒 480p 的视频（$0.45）。
+1. 在 [haryai.com](https://haryai.com/zh/signup?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api) 注册。
 2. 在账户页复制 API key，设成环境变量：`export HARYAI_KEY=...`
 
 视频生成是异步任务：先提交，拿到任务 id，轮询到结束，再下载。
@@ -192,6 +192,6 @@ key、模型和余额相关的错误：
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-17。
+价格截至 2026-12-18。
 
-<!-- 2026-12-17 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
+<!-- 2026-12-18 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->

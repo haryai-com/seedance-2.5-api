@@ -45,7 +45,7 @@ An Unlock is the same version with fewer content limits, under its own model nam
 
 ## Quick start
 
-1. Sign up at [haryai.com](https://haryai.com/en/signup?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api). A verified new account gets $0.35 of balance, enough for a 5 second 480p clip on Seedance 2.5 ($0.45).
+1. Sign up at [haryai.com](https://haryai.com/en/signup?utm_source=github&utm_medium=readme&utm_campaign=seedance-2.5-api).
 2. Copy your API key from the account page and set it: `export HARYAI_KEY=...`
 
 Video generation is an asynchronous task: submit, get a task id, poll until it finishes, then download.
@@ -192,6 +192,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-17.
+Prices as of 2026-12-18.
 
-<!-- Generated on 2026-12-17 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-18 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
