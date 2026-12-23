@@ -162,7 +162,7 @@ Key, model and balance errors:
 |---|---|---|
 | 401 | (empty) | Missing or invalid key |
 | 400 / 503 | `model_not_found` | Model not available to your account / not available now |
-| 403 | `insufficient_user_quota` | Balance too low for the hold (set `duration` to lower it) |
+| 402 | `insufficient_user_quota` | Balance too low for the hold (set `duration` to lower it) |
 
 Ark-format task errors:
 
@@ -192,6 +192,6 @@ A failed task has `error: {code, message}`. Details: [docs/video.md](https://har
 
 MIT. See [LICENSE](LICENSE).
 
-Prices as of 2026-12-23.
+Prices as of 2026-12-24.
 
-<!-- Generated on 2026-12-23 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->
+<!-- Generated on 2026-12-24 from HaryAI's price catalog and https://haryai.com/docs/video.md. Don't edit by hand. -->

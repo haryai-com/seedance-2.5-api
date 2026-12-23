@@ -162,7 +162,7 @@ key、模型和余额相关的错误：
 |---|---|---|
 | 401 | (empty) | Missing or invalid key |
 | 400 / 503 | `model_not_found` | Model not available to your account / not available now |
-| 403 | `insufficient_user_quota` | Balance too low for the hold (set `duration` to lower it) |
+| 402 | `insufficient_user_quota` | Balance too low for the hold (set `duration` to lower it) |
 
 火山方舟格式的任务错误：
 
@@ -192,6 +192,6 @@ key、模型和余额相关的错误：
 
 MIT，见 [LICENSE](LICENSE)。
 
-价格截至 2026-12-23。
+价格截至 2026-12-24。
 
-<!-- 2026-12-23 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
+<!-- 2026-12-24 由 HaryAI 的价格目录和 https://haryai.com/docs/video.md 生成，请勿手改。 -->
